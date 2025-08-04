@@ -1,0 +1,18 @@
+aliases: []
+creation_timestamp: 1753770541023
+current_stage: None
+deployment_job_state: null
+description: ''
+last_updated_timestamp: 1753770541023
+metrics: null
+model_id: m-11f071231ab6476b9c43eab5a462f157
+name: Best Random FOREST model
+params: null
+run_id: 4b1e1ec98d71491eaa0b3809e1d078fb
+run_link: ''
+source: models:/m-11f071231ab6476b9c43eab5a462f157
+status: READY
+status_message: null
+storage_location: file:///e:/MLFLOW/house_Price_Predicition/mlruns/0/models/m-11f071231ab6476b9c43eab5a462f157/artifacts
+user_id: null
+version: 1

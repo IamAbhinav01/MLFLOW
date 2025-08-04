@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/397932848206768563/46c525c8ba6249aabf646b9d06616172/artifacts
+end_time: 1753686687550
+entry_point_name: ''
+experiment_id: '397932848206768563'
+lifecycle_stage: active
+run_id: 46c525c8ba6249aabf646b9d06616172
+run_name: polite-newt-590
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753686687485
+status: 3
+tags: []
+user_id: Abhin

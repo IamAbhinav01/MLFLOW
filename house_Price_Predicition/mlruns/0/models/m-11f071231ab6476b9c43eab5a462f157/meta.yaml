@@ -1,0 +1,10 @@
+artifact_location: file:///e:/MLFLOW/house_Price_Predicition/mlruns/0/models/m-11f071231ab6476b9c43eab5a462f157/artifacts
+creation_timestamp: 1753770533143
+experiment_id: '0'
+last_updated_timestamp: 1753770540958
+model_id: m-11f071231ab6476b9c43eab5a462f157
+model_type: ''
+name: model
+source_run_id: 4b1e1ec98d71491eaa0b3809e1d078fb
+status: 2
+status_message: null

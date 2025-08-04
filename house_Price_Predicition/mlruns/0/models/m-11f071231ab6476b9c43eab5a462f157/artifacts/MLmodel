@@ -1,0 +1,22 @@
+artifact_path: file:///e:/MLFLOW/house_Price_Predicition/mlruns/0/models/m-11f071231ab6476b9c43eab5a462f157/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.9.23
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+mlflow_version: 3.1.4
+model_id: m-11f071231ab6476b9c43eab5a462f157
+model_size_bytes: 362237818
+model_uuid: m-11f071231ab6476b9c43eab5a462f157
+prompts: null
+run_id: 4b1e1ec98d71491eaa0b3809e1d078fb
+utc_time_created: '2025-07-29 06:28:53.191905'

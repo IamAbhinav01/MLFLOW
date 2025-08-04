@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/592751821566523042/fb16824d9961490ab89cf596148088c0/artifacts
+end_time: 1753692906737
+entry_point_name: ''
+experiment_id: '592751821566523042'
+lifecycle_stage: active
+run_id: fb16824d9961490ab89cf596148088c0
+run_name: bright-whale-325
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753692902019
+status: 3
+tags: []
+user_id: Abhin

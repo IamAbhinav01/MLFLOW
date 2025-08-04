@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/592751821566523042/8780a94e154d48fa8054f64cbd60c238/artifacts
+end_time: 1753692890506
+entry_point_name: ''
+experiment_id: '592751821566523042'
+lifecycle_stage: active
+run_id: 8780a94e154d48fa8054f64cbd60c238
+run_name: masked-gnat-965
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753692890447
+status: 4
+tags: []
+user_id: Abhin

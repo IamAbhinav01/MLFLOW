@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/397932848206768563/2fec8c3daf6e4c5fbd3778c01f85bd67/artifacts
+end_time: 1753690555188
+entry_point_name: ''
+experiment_id: '397932848206768563'
+lifecycle_stage: active
+run_id: 2fec8c3daf6e4c5fbd3778c01f85bd67
+run_name: gregarious-owl-393
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753690555096
+status: 3
+tags: []
+user_id: Abhin

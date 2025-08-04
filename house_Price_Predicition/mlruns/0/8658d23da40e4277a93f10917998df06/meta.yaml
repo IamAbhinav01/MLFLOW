@@ -1,0 +1,15 @@
+artifact_uri: file:///e:/MLFLOW/house_Price_Predicition/mlruns/0/8658d23da40e4277a93f10917998df06/artifacts
+deleted_time: 1753770586820
+end_time: 1753769400942
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 8658d23da40e4277a93f10917998df06
+run_name: Random Forest Hyperparameter Tuning
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753769396979
+status: 4
+tags: []
+user_id: Abhin

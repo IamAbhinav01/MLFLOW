@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/397932848206768563
+creation_time: 1753686686977
+experiment_id: '397932848206768563'
+last_update_time: 1753686686977
+lifecycle_stage: active
+name: check localhost connection
